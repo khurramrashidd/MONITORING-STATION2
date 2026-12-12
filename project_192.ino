@@ -20,11 +20,11 @@ DHT dht(dht_pin , dht_type);
 
 //  wifi credentials
 const char ssid[] = "Khurram_Rashid";
-const char password[] = "industrialization";
+const char password[] = "YOUR_WIFI_PASSWORD";
 
 //  io details
 #define IO_USERNAME  "khurram123"
-#define IO_KEY       "aio_guLL90mzZHU6RmNGrryXbWdPsgwU"
+#define IO_KEY       "YOUR_ADAFRUIT_IO_KEY"
 #define IO_BROKER    "io.adafruit.com"
 #define IO_PORT       1883
 
